@@ -1,8 +1,8 @@
-# 🥖 Fornada — pedidos de padaria artesanal
+# Fornada — pedidos de padaria artesanal
 
 Aplicativo Android desenvolvido para a disciplina **Códigos de Alta Performance** (Sistemas de Informação).
 
-**Aluno(s):** _preencher_ · **Professor:** _preencher_ · **Período:** _preencher_
+**Aluno(s):** Heloá dos Santos Souza · **Professor:** David Tahim · **Semestre:** 4º semestre
 
 ## Funcionalidades
 - Cardápio com busca (ignora acentos), filtro por categoria e favoritos
