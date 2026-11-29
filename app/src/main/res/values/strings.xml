@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fornada</string>
+    <string name="canal_pedidos_nome">Status dos pedidos</string>
+    <string name="canal_pedidos_descricao">Avisa quando o pedido muda de etapa</string>
+</resources>
